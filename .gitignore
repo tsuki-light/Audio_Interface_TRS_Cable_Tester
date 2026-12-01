@@ -1,0 +1,14 @@
+# Python
+.venv/
+__pycache__/
+*.pyc
+
+# 量測資料（個人的錄音與報告）
+results/
+
+# 打包產物
+build/
+dist/
+
+# macOS
+.DS_Store
