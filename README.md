@@ -18,7 +18,7 @@
 
 ### 方式一：下載 App（macOS，Apple Silicon）
 
-1. 到 [Releases](../../releases) 下載 `CableTester-macOS-arm64.zip`，解壓縮後把 `CableTester.app` 拖到「應用程式」。
+1. 到 [Releases](https://github.com/tsuki-light/Audio_Interface_TRS_Cable_Tester/releases) 下載 `CableTester-macOS-arm64.zip`，解壓縮後把 `CableTester.app` 拖到「應用程式」。
 2. 這個 App 沒有經過 Apple 公證，第一次開啟時 macOS 會阻擋。在 App 上按右鍵 →「打開」；或到「系統設定 → 隱私權與安全性」按「強制打開」。
 3. 第一次量測時，macOS 會詢問麥克風權限，請允許（程式要從介面的輸入錄音）。
 
@@ -29,8 +29,8 @@ App 版的量測結果存在 `~/Documents/CableTester/results/`。
 需要 Python 3.10 以上。
 
 ```bash
-git clone https://github.com/<你的帳號>/<repo 名稱>.git
-cd <repo 名稱>
+git clone https://github.com/tsuki-light/Audio_Interface_TRS_Cable_Tester.git
+cd Audio_Interface_TRS_Cable_Tester
 python3 -m venv .venv
 .venv/bin/pip install -r requirements.txt     # Windows：.venv\Scripts\pip install -r requirements.txt
 .venv/bin/python cable_test_gui.py            # 啟動 GUI
